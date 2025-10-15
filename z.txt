@@ -1,0 +1,15 @@
+z
+ajuhmani@c2r5s13:~$ mdkir z
+bash: mdkir: command not found...
+Similar command is: 'mkdir'
+ajuhmani@c2r5s13:~$ mkdir z
+ajuhmani@c2r5s13:~$ cat z
+cat: z: Is a directory
+ajuhmani@c2r5s13:~$ cat z.txt
+cat: z.txt: No such file or directory
+ajuhmani@c2r5s13:~$ echo"z"z.txt
+bash: echozz.txt: command not found...
+ajuhmani@c2r5s13:~$ echo "z" >z.txt
+ajuhmani@c2r5s13:~$ cat z.txt
+z
+
